@@ -53,3 +53,7 @@ Project Files
 Implementation
 
 The design was simulated, synthesized and implemented using Xilinx Vivado. The functionality was verified on the FPGA board using LED outputs.
+
+## FPGA Implementation Video
+
+[Watch Up Counter FPGA Demonstration](Up%20counter%20FPGA%20implementation.mp4)
