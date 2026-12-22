@@ -34,3 +34,4 @@ Gained practical experience in digital counter design, Verilog HDL coding, FPGA 
 FPGA Hardware Demonstration
 
 Watch Down Counter FPGA Demonstration
+Down%20counter%20FPGA%20implementation.mp4
