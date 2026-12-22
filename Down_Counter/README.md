@@ -30,3 +30,7 @@ The design was simulated, synthesized, and implemented using Xilinx Vivado. The 
 Learning Outcome
 
 Gained practical experience in digital counter design, Verilog HDL coding, FPGA implementation, and hardware verification.
+
+FPGA Hardware Demonstration
+
+Watch Down Counter FPGA Demonstration
