@@ -15,7 +15,7 @@ Project Files
 * Verilog source code
 * Simulation waveform
 * Synthesis design report
-* Elaborated design schematic
+* Synthesized design schematic
 * Implemented design schematic
 * Utilization report
 * Power report
