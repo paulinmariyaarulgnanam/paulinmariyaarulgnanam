@@ -16,7 +16,7 @@ Project Files
 
 * Verilog Source Code
 * Simulation Results
-* Synthesized Design Schematic
+* Elaborated Design Schematic
 * Implemented Design Schematic
 * Synthesis Reports
 * Resource Utilization Report
