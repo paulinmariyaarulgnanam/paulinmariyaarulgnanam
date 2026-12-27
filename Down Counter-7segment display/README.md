@@ -16,7 +16,7 @@ Project Files
 * Simulation waveform
 * Synthesis design report
 * Synthesized design schematic
-* Implemented design schematic
+* Elaborated design schematic
 * Utilization report
 * Power report
 * Input and output ports
